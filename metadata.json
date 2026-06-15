@@ -1,0 +1,6 @@
+{
+  "name": "Bill Carslake",
+  "description": "Artistic collection and multi-media responses of composer and conductor Bill Carslake, featuring The Singing Glacier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
